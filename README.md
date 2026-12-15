@@ -3,7 +3,7 @@
 <img src="assets/profile-banner.svg" alt="Abdul Irfan | Developer, Infrastructure, Founder" width="100%">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square)](https://www.linkedin.com/in/airfan1)
-[![Norco IT Solutions](https://img.shields.io/badge/Norco_IT_Solutions-Website-243B55?style=flat-square)](https://norco.cloud)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Website-243B55?style=flat-square)](https://abdulirfan.com/)
 
 </div>
 
@@ -58,7 +58,7 @@ I build practical software and technology solutions with a focus on security, re
 
 | Project | Description |
 | :--- | :--- |
-| [Norco IT Solutions](https://norco.cloud) | Business IT services, infrastructure, cybersecurity, and technology solutions. |
+| Norco IT Solutions | Business IT services, infrastructure, cybersecurity, and technology solutions. |
 | [Watch Hub](https://github.com/abdulirfan1/watch-hub) | A reference-first watch research platform built with React and TypeScript. |
 
 ## Current Focus
@@ -68,14 +68,6 @@ I build practical software and technology solutions with a focus on security, re
 - Secure and maintainable cloud infrastructure
 - Native Apple application development
 - Independent software products
-
-## GitHub Activity
-
-<div align="center">
-
-[![Public contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=abdulirfan1&theme=github-compact&hide_border=true)](https://github.com/abdulirfan1)
-
-</div>
 
 ---
 
