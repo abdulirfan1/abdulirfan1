@@ -58,7 +58,7 @@ I build practical software and technology solutions with a focus on security, re
 
 | Project | Description |
 | :--- | :--- |
-| [Norco IT Solutions](https://github.com/abdulirfan1/norco-it-solutions) | Business IT services, infrastructure, cybersecurity, and technology solutions. (Private repository) |
+| [Norco IT Solutions](https://norco.cloud/) | Business IT services, infrastructure, cybersecurity, and technology solutions. |
 | [StayGuide](https://thestay.guide/) | Full-stack SaaS platform for short-term rental hosts, with digital guest guidebooks, property management, and subscription billing. |
 | [F1Hub](https://f1-hub-test.vercel.app/) | Formula 1 live timing, race replays, telemetry, and championship data, built with Next.js and FastAPI. |
 | [Watch Hub](https://github.com/abdulirfan1/watch-hub) | A reference-first watch research platform built with React and TypeScript. [Live demo](https://abdulirfan.com/watch-hub/) |
